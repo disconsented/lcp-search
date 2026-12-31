@@ -7,12 +7,13 @@ export function asHtml(index: Index, entries: Entry[], tier: Tier): string {
 			(e) =>
 				`<h3>${escape(e.name)}</h3><p><i>${escape(subtitle(e))}</i></p>${index.render(e, tier)}`
 		)
-		.join('<br>');
+		.join('<hr>');
 }
 
 /** Puts formatted and plain text on the clipboard. */
 export async function copy(html: string) {
-	const text = toPlain(html);
+	// Sanitized prose has no <hr>, so each one is a boundary between entries.
+	const text = html.split('<hr>').map(toPlain).join('\n\n---\n\n');
 	try {
 		await navigator.clipboard.write([
 			new ClipboardItem({
