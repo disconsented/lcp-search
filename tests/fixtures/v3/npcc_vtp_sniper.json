@@ -1,0 +1,44 @@
+[
+  {
+    "id": "vtp_npcc_sniper",
+    "name": "Sniper",
+    "role": "artillery",
+    "info": { "flavor": "Far away.", "tactics": "Stays far away.", "terse": "Long range." },
+    "stats": {
+      "activations": 1,
+      "armor": 0,
+      "hp": [8, 10, 12],
+      "evade": [10, 10, 12],
+      "edef": 8,
+      "heatcap": 6,
+      "speed": 4,
+      "sensor": 15,
+      "save": [10, 12, 14],
+      "hull": -1,
+      "agility": [1, 2, 3],
+      "systems": 1,
+      "engineering": 0,
+      "size": 1
+    }
+  },
+  {
+    "id": "vtp_npcf_sniper_rifle",
+    "name": "Long Rifle",
+    "base": true,
+    "type": "weapon",
+    "weapon_type": "Heavy Rifle",
+    "attacks": 1,
+    "damage": [{ "type": "Kinetic", "val": [6, 8, 10] }],
+    "range": [{ "type": "Range", "val": 20 }],
+    "tags": [{ "id": "tg_ordnance" }, { "id": "tg_loading" }]
+  },
+  {
+    "id": "vtp_npcf_sniper_spot",
+    "name": "Spot",
+    "base": false,
+    "type": "tech",
+    "tech_type": "Quick",
+    "effect": "Mark a target.",
+    "tags": [{ "id": "vtp_tg_marked" }]
+  }
+]

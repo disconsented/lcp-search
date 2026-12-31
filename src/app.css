@@ -1,0 +1,61 @@
+@import 'tailwindcss';
+@import '@skeletonlabs/skeleton';
+@import '@fontsource-variable/inter';
+@import './theme.css';
+
+html {
+	background: var(--color-surface-950);
+	color: var(--color-surface-50);
+	font-family: 'Inter Variable', sans-serif;
+}
+
+.clipped {
+	clip-path: polygon(100% 0, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0 100%, 0 0);
+}
+
+.label {
+	@apply text-[0.65rem] font-bold tracking-[0.15em] text-surface-300 uppercase;
+}
+
+mark {
+	@apply rounded-xs bg-warning-500 px-px text-surface-950;
+}
+
+/* Rendered pack text. */
+.prose {
+	@apply text-[0.95rem] leading-7;
+}
+.prose p {
+	@apply my-2.5;
+}
+.prose b,
+.prose strong {
+	@apply text-surface-50;
+}
+.prose ul {
+	@apply my-1.5 list-disc pl-5;
+}
+.prose ol {
+	@apply my-1.5 list-decimal pl-5;
+}
+.prose h3,
+.prose h4 {
+	@apply mt-3 mb-1 text-xs font-extrabold tracking-[0.15em] text-secondary-400 uppercase;
+}
+.prose code {
+	@apply text-error-400;
+}
+.prose td,
+.prose th {
+	@apply border border-surface-700 px-2 py-0.5 align-top;
+}
+
+/* Skeleton picks heading and text colours from the colour scheme. */
+html {
+	color-scheme: dark;
+}
+h1,
+h2,
+button {
+	color: inherit;
+}

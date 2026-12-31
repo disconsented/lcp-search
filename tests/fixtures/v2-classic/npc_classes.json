@@ -1,0 +1,27 @@
+[
+  {
+    "id": "ctp_npcc_brute",
+    "name": "Brute",
+    "role": "striker",
+    "info": { "flavor": "Big.", "tactics": "Hits things." },
+    "stats": {
+      "activations": [1, 1, 1],
+      "armor": [1, 1, 2],
+      "hp": [12, 14, 16],
+      "evade": [8, 8, 8],
+      "edef": [8, 8, 8],
+      "heatcap": [6, 6, 6],
+      "speed": [4, 4, 4],
+      "sensor": [8, 8, 8],
+      "save": [10, 12, 14],
+      "hull": [2, 3, 4],
+      "agility": [0, 0, 1],
+      "systems": [-2, -1, 0],
+      "engineering": [0, 1, 1],
+      "size": [[1], [1], [2]]
+    },
+    "base_features": ["ctp_npcf_brute_smash", "ctp_npcf_brute_tough"],
+    "optional_features": ["ctp_npcf_brute_shove"],
+    "power": 100
+  }
+]

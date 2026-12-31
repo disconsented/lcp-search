@@ -1,0 +1,8 @@
+{
+  "name": "V3 Test Pack",
+  "author": "Test",
+  "description": "V3 layout",
+  "version": "1.0.0",
+  "item_prefix": "vtp",
+  "v3": true
+}

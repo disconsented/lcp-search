@@ -1,0 +1,10 @@
+[
+  {
+    "id": "ctp_npct_grunt",
+    "name": "Grunt",
+    "description": "One hit point.",
+    "base_features": ["ctp_npcf_grunt_fragile"],
+    "optional_features": [],
+    "power": 25
+  }
+]

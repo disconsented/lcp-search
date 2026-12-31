@@ -1,0 +1,31 @@
+[
+  {
+    "id": "vtp_npct_veteran",
+    "template": true,
+    "name": "Veteran",
+    "description": "Seen it all.",
+    "prohibitTemplates": ["npct_grunt"],
+    "optionalMin": 1,
+    "optionalMax": 2
+  },
+  {
+    "id": "vtp_npcf_veteran_steady",
+    "name": "Steady",
+    "base": true,
+    "type": "trait",
+    "effect": "+1 Accuracy on the first attack each round.",
+    "active_effects": [{ "name": "Steady", "detail": "+1 Accuracy." }]
+  },
+  {
+    "id": "vtp_npcf_veteran_sidearm",
+    "name": "Sidearm",
+    "base": false,
+    "type": "weapon",
+    "weapon_type": "Auxiliary CQB",
+    "attacks": 1,
+    "attack_bonus": [1, 2, 3],
+    "damage": [{ "type": "Kinetic", "val": [2, 3, 4] }],
+    "range": [{ "type": "Range", "val": 5 }],
+    "bonuses": [{ "id": "hp", "val": 2 }]
+  }
+]

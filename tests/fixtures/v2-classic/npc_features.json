@@ -1,0 +1,99 @@
+[
+  {
+    "id": "ctp_npcf_brute_smash",
+    "name": "Smash",
+    "origin": {
+      "type": "Class",
+      "name": "Brute",
+      "base": true
+    },
+    "type": "Weapon",
+    "locked": false,
+    "weapon_type": "Main Melee",
+    "attack_bonus": [
+      1,
+      2,
+      3
+    ],
+    "accuracy": [
+      0,
+      0,
+      0
+    ],
+    "damage": [
+      {
+        "type": "Kinetic",
+        "damage": [
+          4,
+          6,
+          8
+        ]
+      }
+    ],
+    "range": [
+      {
+        "type": "Threat",
+        "val": 1
+      }
+    ],
+    "tags": [
+      {
+        "id": "tg_knockback",
+        "val": 1
+      }
+    ],
+    "on_hit": "Target is knocked Prone.",
+    "effect": ""
+  },
+  {
+    "id": "ctp_npcf_brute_tough",
+    "name": "Tough",
+    "origin": {
+      "type": "Class",
+      "name": "Brute",
+      "base": true
+    },
+    "type": "Trait",
+    "locked": false,
+    "effect": "The Brute has +5 HP.",
+    "bonus": {
+      "HP": 5
+    },
+    "tags": []
+  },
+  {
+    "id": "ctp_npcf_brute_shove",
+    "name": "Shove",
+    "origin": {
+      "type": "Class",
+      "name": "Brute",
+      "base": false
+    },
+    "type": "Reaction",
+    "locked": false,
+    "trigger": "An adjacent character moves.",
+    "effect": "Push them 1 space.",
+    "tags": [
+      {
+        "id": "tg_recharge",
+        "val": 5
+      }
+    ]
+  },
+  {
+    "id": "ctp_npcf_grunt_fragile",
+    "name": "Fragile",
+    "origin": {
+      "type": "Template",
+      "name": "Grunt",
+      "base": true
+    },
+    "type": "Trait",
+    "locked": false,
+    "effect": "The Grunt has 1 HP.",
+    "override": {
+      "hp": 1
+    },
+    "tags": []
+  }
+]
