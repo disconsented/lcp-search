@@ -147,6 +147,7 @@
 				</button>
 			{/each}
 		</div>
+		<a class="label hover:underline" href="https://github.com/disconsented/lcp-search">GitHub</a>
 	</div>
 </header>
 
